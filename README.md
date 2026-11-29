@@ -13,6 +13,44 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Noviembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-11-29</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-11-29)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ من الداخلة إلى الساحل: كيف يترجم الميناء الأطلسي الرؤية الملكية لإنعاش القارة الإفريقية - العمق المغربي 🔗<a href="https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EXzRNZnM1SmhJYnRFQ2Z5SlB6MWNvaE1jMzQycFJzRWlTZnBwXzNrZkJJWXpEVzBaRDdCbzFoU3pIRUFYNlHSAUtBVV95cUxQRTVKblNTRzU2TXgtQ3JoWTJYeGVZSXYwRlV3Vk5ldEZzdTJVQzFUQm4zZDl3NUtWTzdkMGowRTdvNFlBV2tzZjVxZ1E?oc=5">LINK</a>
+‎2️⃣ الداخلة الأطلسي.. من مشروع مينائي إلى بوابة اقتصادية تربط المغرب بغرب إفريقيا - زنقة 20 🔗<a href="https://news.google.com/rss/articles/CBMiREFVX3lxTE9WNWdWSE9ZU2lrSU1DNjh6RGtvTE45OGFtdmpBM3huOURwSGVSZWQ0VkRKSDRpSHo4RjJoUFk5YkxnR1I4?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ المغرب كيبني ميناء… وسط البحر! 🇲🇦🌊 كيفاش كيتبنى؟ #1 🔗<a href="https://www.youtube.com/watch?v=O1NoVUNsyn8">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Los titulares de hoy anuncian la puesta en marcha del puerto atlántico de Dakhla, describiéndolo como la materialización de la visión del rey para impulsar el renacimiento del continente africano.  
+
+Asimismo, se señala que el proyecto evoluciona de una obra portuaria a una puerta económica que conectará a Marruecos con África Occidental, y se menciona que el puerto se está construyendo en medio del mar, planteando preguntas sobre su método de edificación.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-11-28</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-11-28)
