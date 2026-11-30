@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Noviembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-11-30</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-11-30)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+1️⃣ Dakhla Atlantique dépasse 75% d’avancement et vise une mise en exploitation fin 2029 - Le Matin.ma 🔗<a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBTRnR2S19YWjY3cG9wMGR6WlpmaXJMTzFFX0NFQklHU21GcXAtUVJfUXlVYnVWRTlnTHV6eUt3R3ZVY040TTlDWUxabDRRTUJvVTh2NV9jNGN6YzZubWc2b0c5dG94eHhidnBtaWpwZFBHTUhJLW5xcGZtWDdHUdIBgwFBVV95cUxNdDZkLVlBU3BIa3NMV09JZ2huT0d4T05yWTRTLWN1MWFEX202OWVZWERsWmVoblhJaWR2XzAyb2ZJTG9EZkRha2t0YTFtTkpkVWJxb2JKSk9oczNPZl8tellETGFadEcwWUM1SGpPLW0td2t6bVB4NThyMUJzV1RUX29adw?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+1️⃣ Morocco Is Building Foreign Policy Through Ports - Middle East Forum 🔗<a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPR0V0NEFXQWNzcm9WZU5GdTFSTW9QY2x0Y0FSS0IwMG16Qm40eUdaSS1fbklCN21Pa3lxNjZuT1lFY0Y0dlF4enNoWV8zaGdoQjJ2QUFhVTd1VUw5dmFGVUZTUEpWXzJISGtSMTRSdG40VUcwZGJzNVFJSzBXN1NqeWRPVGt2Q1RVOS1iOUxn?oc=5">LINK</a>
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ المغرب كيتحدى المحيط لبناء أضخم ميناء! 😱🇲🇦 🔗<a href="https://www.youtube.com/watch?v=Vdcrm0Ald44">LINK</a>
+2️⃣ المغرب يفتح بوابة الأطلسي لدول الساحل   والجزائر تدخل سباقاً صعباً! 🔗<a href="https://www.youtube.com/watch?v=-4p9Utxt0ms">LINK</a>
+3️⃣ Comment le Maroc transforme l&amp;#39;Atlantique en terres fertiles au Sahara 🔗<a href="https://www.youtube.com/watch?v=Zc2jf5GMeLE">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+El proyecto del Puerto Dakhla Atlántico avanza más del 75 % y tiene como objetivo iniciar su explotación a finales de 2029, según informa Le Matin.ma. En el mismo contexto, se destaca que Marruecos está utilizando sus puertos como herramienta de política exterior y ha abierto una puerta atlántica para los países del Sahel, mientras Argelia también se incorpora a una competencia en la zona.
+
+Los titulares resaltan la intención de Marruecos de construir el puerto más grande del océano, describiendo el esfuerzo como un desafío al mar, y señalan que el país busca transformar la zona atlántica del Sahara en tierras fértiles. No se añaden datos adicionales más allá de lo expresado en los encabezados.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-11-29</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-11-29)
