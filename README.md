@@ -10,6 +10,46 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📁 <b>2026</b></summary>
 
 <details>
+<summary>📂 <b>Diciembre</b></summary>
+
+<details>
+<summary>📅 <b>2026-12-01</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-01)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+1️⃣ Revue de presse de ce lundi 30 novembre 2026 - Hespress Français - Actualités du Maroc 🔗<a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTVEbWs3Y1h1TmRPb0pPU3lMY0wwZ05oMk91WlRzQk9tZG10Rm1WSG9Oc3J2emlyVkxkY21id1dIYjFZTHlCNXpTNnlFTEp6YVFDSlBKc0toekJ6ZWNneTFyUUNqRXVncG1SRmVNWVhVS04ya3JyLXMtOFJsQS1DRTJGeHNleEE?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+• No hay noticias
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha publicado la "Revue de presse de ce lundi 30 novembre 2026" en la edición francesa de Hespress, dentro de la sección de Actualités du Maroc.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+</details>
+
+<details>
 <summary>📂 <b>Noviembre</b></summary>
 
 <details>
