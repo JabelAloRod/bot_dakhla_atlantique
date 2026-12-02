@@ -13,6 +13,46 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-02</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-02)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+1️⃣ Port Dakhla Atlantique : le chantier franchit le cap des 75 % - APAnews - Agence de Presse Africaine 🔗<a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0d2UExWczBBXzZSVXk0Y3hpVUVhQVVRcDR0NWxFOF95c1l4ckhCblMxMEtDWlVrdFhDYUs3YUVuVmUwOFpiYm1UVGlGX1lTcldrc1BTeFRhbDFZNFBmVGpzaEVDWjFOZjJUMzk1MnRyZ0xVOV8xSU40bVhHYmhjLXRSTlVuelFNeXB0VDdYcUJQOWM?oc=5">LINK</a>
+2️⃣ Revue de presse nationale du lundi 30 novembre 2026 - la vérité 🔗<a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1rd3Q5akJSMy1FczZSY21zM3E2Y05uaUN1a0w1eGFDQ2trMWprM2p1SXhGQlZLaXFrUnhwRlNmMF9nbmhuYThXYmY2bE1IRzZ4RFlHVzhKbW05SEhncTRGei1NMWFPd2lnbjN4MVVzVFhPQQ?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ ميناء الداخلة الأطلسي.. الأشغال تتجاوز 75% والتشغيل مرتقب نهاية 2029 - تليكسبريس - تليكسبريس 🔗<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DM29rdlc5XzVycFFiNC1UY1FyUF9STWlBdTVxSzdaaWpEeUowSXhQdmFLZVBoNGhpT3doOTZPbEpqTWwzZ0I5VllDTdIBU0FVX3lxTE1WWXJVdm1XQWZlZUpZUHFTRldfU0E0bTlHZmdIQmk1V1UzS2ZFSWJqdFRkSWRyb1FLSW1DRWNud09XeVQyZ1hZYUVfdHpNdGR6VThB?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ شاهد ميناء الداخلة العظيم 🔗<a href="https://www.youtube.com/watch?v=MLfRcuUBIjU">LINK</a>
+2️⃣ ميناء الداخلة: المغرب كيبني بوابة إفريقيا! ⚓🇲🇦 #shorts  #اكسبلور #المغرب #maroc #تاريخ #morocco 🔗<a href="https://www.youtube.com/watch?v=k8YLFrUgoXA">LINK</a>
+3️⃣ ميناء الداخلة الأطلسي: كيفاش المغرب كيبني بور وسط البحر؟ 🔗<a href="https://www.youtube.com/watch?v=hkVqy3PjyTk">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy varios medios informaron que la obra del Puerto Dakhla Atlántico ha superado el 75 % de avance y que su puesta en marcha está prevista para finales de 2029.  
+
+Además, se difundieron contenidos audiovisuales que presentan el puerto como una infraestructura destacada, y se incluyó una reseña de prensa nacional del lunes 30 de noviembre de 2026.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-01</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-01)
