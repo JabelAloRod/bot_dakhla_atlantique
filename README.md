@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-03</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-03)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+1️⃣ Dakhla Atlantique adelanta su cerco a los puertos canarios - Canarias en Pleno 🔗<a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1MRklRNmVna1RmVU91c1lzVURScGxzbmFEaWNuMk5WTHBMZzZnSTBfWHRtUEczdGdDeEJBRUpTcHhMZHJnUlV4QTZpUWU1Wl9zZlUxZkZnbTBlRGF6VzNMMnY3MC1xMmhlSVNYVldiSGs0dw?oc=5">LINK</a>
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ أشغال ميناء الداخلة الأطلسي تقترب من مراحلها النهائية - العالم 24 🔗<a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE9idmNJa2RaTFRNNlZMZ0tPdk96d3U0Z29nQmp2cGJEd3JJOWdUSXgwZE1ITlpINkphREJ4Tjhtc0NIZWl0OWxsaA?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ شنو غادي يوقع إلا الجزائر ضربات ميناء الداخلة؟ 🔗<a href="https://www.youtube.com/watch?v=y5j4VAHbQTc">LINK</a>
+2️⃣ ميناء الداخلة الأطلسي بوابة المغرب نحو أفريقيا  كل ما تحتاج معرفته 🔗<a href="https://www.youtube.com/watch?v=Sjepg6HaTwo">LINK</a>
+3️⃣ المغرب غرق 200 بلوك بيطون في البحر ...باش يبني ميناء الداخلة لغيكون بوابة الصحراء المغربية 🔗<a href="https://www.youtube.com/watch?v=8YRtQnlHjus">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se han publicado varios titulares sobre el Puerto de Dakhla Atlántico. Uno indica que Dakhla Atlántico adelanta su cerco hacia los puertos canarios, mientras otro informa que los trabajos de construcción del puerto están próximos a sus etapas finales. Un quinto titular señala que Marruecos ha hundido 200 bloques de hormigón en el mar como parte de la obra para convertir el puerto en una puerta de acceso a la zona del Sahara marroquí.
+
+Otros encabezados destacan la dimensión estratégica del puerto: se lo describe como la “puerta de Marruecos hacia África” y se ofrece información general al respecto. Además, se plantea una pregunta sobre las posibles consecuencias si Argelia realizara ataques contra el puerto.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-02</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-02)
