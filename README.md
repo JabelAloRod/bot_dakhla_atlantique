@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-04</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-04)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+1️⃣ Maroc - France : La coopération prend forme à Dakhla - laquotidienne.ma 🔗<a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGtoSlphWGt5LU53OGgtQS1nRUhjaC0yNEJsb3NMNmRNSkxDLUZWYzVfOGREczY3VzdoOFhpYm5sNGpVTjgyak10VVZwUWlkS0VDakN6ZkhhcDNESk83VlFMbHFwTlMzSWtDMDRUbUZkUUF0Q3lDOXl1ejJyMGVhOU9JWnRSZEdVUXJvcmhxdzdncmFYMDgyS3BPWQ?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ لماذا يراهن المغرب على ميناء الداخلة الأطلسي لربط إفريقيا بالعالم؟ 🔗<a href="https://www.youtube.com/watch?v=dyOC3oRF7yY">LINK</a>
+2️⃣ ميناء الداخلة الأطلسي: علاش ميناء جديد والداخلة عندها واحد؟ 🔗<a href="https://www.youtube.com/watch?v=bqNYmDs2efo">LINK</a>
+3️⃣ كابوس جزر الكناري ميناء الداخلة... باقي ما تحلّش وإسبانيا خايفة منو 🔗<a href="https://www.youtube.com/watch?v=KUx3a-3xXug">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha publicado que la cooperación entre Marruecos y Francia está tomando forma en Dakhla, según el medio laquotidienne.ma. En varios titulares en árabe se destaca que Marruecos apuesta por el puerto atlántico de Dakhla como un punto para conectar África con el resto del mundo.  
+
+Otros titulares cuestionan la necesidad de un nuevo puerto atlántico en Dakhla al señalar que ya existe uno, y señalan que el proyecto aún no está abierto, generando inquietud en España, que según los medios percibe el puerto como una amenaza.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-03</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-03)
