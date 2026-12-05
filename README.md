@@ -13,6 +13,46 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-05</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-05)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+1️⃣ Acquisition de la SNTL et de la SOSIPO: Marsa Maroc accélère sa mutation en opérateur portuaire et logistique intégré - Le360 🔗<a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUUZEZWxwOU1ZaldONTZoUlpxWEtIclY5Y2hFTXQyV0VwOE5kZkRqaUxoNTlkZjMyZXNPeGMwU1FhZGZZX1YxLUl0V1RzaXVxam1YVlVHNzN1Z2NVOHRIX3BnYWNuYjNkUjhGSTRMOGJ5ZzhtNWVzRU1TLUJrS1Z2MWZTY3NaaWZ4R193NjNMaFFUaXlUdXVrbjhXeUhUcEZSYndNeEJPYWRXdXJuQmRmTjRPRTNRaWpyS1VRam5qUnBhd0RLTXNXMzE5akVwWjJHcUtuQmlhUGE5WWUzekpDNFFEcTNmRmF2VEE?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ وفد مالي يزور الداخلة لاستكشاف فرص الاستثمار وتعزيز المبادلات التجارية - 24saa.com 🔗<a href="https://news.google.com/rss/articles/CBMivgJBVV95cUxPZVZIbzc5cl9kdkprbW5XQzlWWW01UjFUeGE4NmU4dzB0R3NCVF9xQUVxdWc2ZFJHRzlPTFdfM2pwTXh5YWtsVmg1OEh2WElHZXhmbmptSEtLQ1I2OU1SZ0NBeWhSamxlNGtIaF9ndUVhbGZnSE1nMGtlQ21HY0FRNkF3eU9WLWF2YUw5ZDVWRXFvZVJmMkJMOS05RU8zME1rbVlwNU5WYXFRSEtKSy1MMWJZb3hfS0hVbVBieXViN3RldmN3TGxxNUg5bTc4VGR0X2ExM19VaWEzcjExelBSQ25YNVI1cFFUYk9NUElQbzJfdWZZQlQwVExHQVF2S0psVV9fMm4xYUVmOW1XM09NOGZDMnlFU0w3M3pZRHZ2Q1U4NUlhejUwdkdvOExkb2RDenNMY0N5a0xOWUVxY0E?oc=5">LINK</a>
+‎2️⃣ وفد مالي يبحث فرص الاستثمار والتعاون الاقتصادي بجهة الداخلة – وادي الذهب – اليوم 24 - اليوم 24 🔗<a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE1hV2xFSXZzOEFKMWZIUzFDOHg1cEZkcjJwVU1HaTlWVklFalduOS1DOWl4RnFEdUUtMzFvUFBfOUx3eG9IbTRVaHdn?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ ميناء الداخلة الأطلسي.. كيفاش كيتبنى ميناء وسط البحر؟ 🔗<a href="https://www.youtube.com/watch?v=lT-N1aPgog4">LINK</a>
+2️⃣ ⚓ Port Dakhla Atlantique : 12,5 MM DH, 75 % achevé… le Maroc ouvre l&amp;#39;Atlantique au Sahel ? 🇲🇦 🔗<a href="https://www.youtube.com/watch?v=fhBm28CH29c">LINK</a>
+3️⃣ ميناء الداخلة الأطلسي.. رهان المغرب على التجارة الإفريقية 🔗<a href="https://www.youtube.com/watch?v=iSipuUWfWr4">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Marsa Maroc ha anunciado la adquisición de la SNTL y de la SOSIPO, lo que acelera su transformación en un operador portuario y logístico integrado. En paralelo, dos delegaciones financieras han visitado la zona de Dakhla para explorar oportunidades de inversión, reforzar los intercambios comerciales y buscar cooperación económica en la región.
+
+Los titulares también indican que el puerto de Dakhla Atlántico está siendo construido en medio del mar, con una inversión de 12,5 millones de dirhams y un avance del 75 % de la obra. Además, se presenta el puerto como una apuesta de Marruecos para impulsar el comercio africano y abrir el Atlántico al Sahel.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-04</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-04)
