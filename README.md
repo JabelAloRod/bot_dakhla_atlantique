@@ -13,6 +13,48 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-06</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-06)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+1️⃣ Dakhla: una delegación maliense explora las oportunidades de cooperación económica y el potencial de la región - Le360 🔗<a href="https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb0ZFbUdYNGprZ2J5c1FXZ1BWQXhfRlhUcE9tRVNPdFZUTnRBUVNvUUJlYnlkdkpBaDNZQzRhM1JwUGpURTItVmZSa3BNc05vOHRwbGJDbEhSMXVYbDNiRGZyejQ4dU9IQUNieWZyZE8yenNzSUZHNjh6U1kxMTFJMklnbHJ0RzBBZ1owVXUyQnMxYzR0LTNhSlFTXzZIYkNSSDZEN3o4Vi1HT3lya1JVTENmclRBai1QZjRnaWV6NlV1X2wxZnNTcFJGazhxOGIwSm53eGZ5RVgyQ3NjUm9TUk8yQS1ITzZqSXNOdA?oc=5">LINK</a>
+
+🇫🇷 <b>Francés</b>
+1️⃣ Port de Dakhla Atlantique : 76 % des travaux réalisés, une mise en service prévue en 2029 - Hespress Français - Actualités du Maroc 🔗<a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPZUp6M3FZbFFwUkd3OGREdkhSaWVLU3U5MTBMNDN6ZGZlbTBoWGxDYXBRT3BUaWVPUEs2TmJIM0ZFT3I0S2xzNmtKYnJlQkg0OGtqQmkySkZNM09xVlBfZUJVUXd2R3VYaFhvZEJmOFBnSndlRmFJNXF3YkpBRXMySWM1azNOXzVjQno4STNCaW5kdDA5NzlMQ2JCTHhwVk8tdGpjNEcyUndpeUItWlUzRDBlZDVwWTh0M21ScQ?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ ورش ميناء الداخلة الأطلسي .. 76% من الأشغال واستغلال مرتقب في 2029 - Hespress - هسبريس جريدة إلكترونية مغربية 🔗<a href="https://news.google.com/rss/articles/CBMi0gJBVV95cUxNVEJScUhhSTBfYVdwOENxVXdYME9CZi1iTWw5cGk4UGNCSlpLVF9aaGg2S1ZSOUkwSTRlbENZLXhYd2lBY3J5aXZna3IyUFhCZTYzeXhGT201QWpnRFM1T3ZZNUdvZmprVFc2dFJtMnRfYkJxcFRwUXBhZUgyN1FpazlVeHZ2TGlGZXV1WDVrU1pZSjFjbzFJQ1RhWExRSGlQZ0RfUmVMcERXUU9XakVJWGdaZC1SRFRMX2hmOWlBVjd3TDl3NlhaVmU2ek5VdlJidVpVdXduajNpcmJqTWo2OVFaN3FNQ1kzNElpcFRHZ0xnbVZWN2xDR0FZSUxjU1JnZWZqbDZsUjdVVE16STE3VVNpX1RzV3BwdHJlTDY1b281UFdaT0hZUDE2ZnZEbW1MQkNkVmxPSTZYM1lxY1ZlV1Vid0J3am1UaGZTT2kxZE1EZw?oc=5">LINK</a>
+‎2️⃣ ميناء الداخلة الأطلسي يقترب من الاكتمال بنسبة إنجاز بلغت 76% - العالم 24 🔗<a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE9feVpRNVJEa2NMSmQxVFZyU2lIMTNHa1FjUVVqZTJ3S3J0dU5WZ29QT1VfTHVqYnJsa3d6emJGZ1lOYzRncTlPTg?oc=5">LINK</a>
+‎3️⃣ من الداخلة إلى الأسواق العالمية.. الميناء الأطلسي يتجاوز 75% من الأشغال ويفتح آفاقا اقتصادية جديدة - جريدة الساحل بريس 🔗<a href="https://news.google.com/rss/articles/CBMiwwJBVV95cUxNdnpXa3FsbjBjOHg1Uk9jRnF0RnF2Z3BRMy11eWt5VlRMNkNHRlFyaXMzRjlqc1JZazdOMHNtYThodldmRmNPS3U4S2swQkxKRTF6ampUcTMwaHp6T1U3NFhqYkhRX1VqNzNwalZKNXVSb1RuRDNpa2p4bzg5YldWLVR0LUkybC02RXphYVVpR0ZtbGdTZVg4NEZZM2c1WjFZNDBwR1lMRm5DTWVaNmtTMnplX3ZYeFd3cGUzbS1TQzFBV2MzQ09TWkxiZHRUbGVzbWhtaFR2RUp3ZTRxTU9Sajd0M1ZZS1lURnFNMzhZaFhGUUFlZTFyZ2xuYkVxVUJRd1ZETnZ2M05rRlBTRlRaRWM4T1dxQUdfV1VzZ2txYnppNExkV01WZFhVT0h0clNHOHhpaVBwdnVNVVpRbjFMVDBjYw?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+1️⃣ Mali Eyes Atlantic Access Through Morocco’s Dakhla Port Project - Barlaman Today 🔗<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUoxMlNwOTQzVTlPTGdjc3FIQzdMN29zX2Q3OUd2WUJvTUx3SXVJM2hZMkFnX3g2SjRIUndZYVBMaXlWOWQ0U09hV09wLUJVNVNQVXQ4UHhuTFdLc3pIVktfSFNZTXFIVU15UFVLY1RkOEdGemZQcnVTLVB4Q0JJM1NObnRWR3JWakFLZGdTU3BSb1RhcUlBWFNMRGEtTkJrTFE?oc=5">LINK</a>
+2️⃣ Dakhla Atlantic Port 76% complete, set to begin operations in 2029 - HESPRESS English - Morocco News 🔗<a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ29wS2h6QkZsS0VxNVVfaWZFbC1rakNvd0VWY2FZTXhGU25aR0lhSXBVYnpBbHhzS2ZWVk5jbFlUVEFOZ1Nhc2p0djlRcjhTT2Z4d2J0dGllTV9xWkwwMXQxeERXdGMxSWdwRnlLeTVzYVowN0M3WUpUcFZQQ0tMSnZNYVJsWXhjS3RxbEtlcFhqenJrbXdPRFRITmpBSVFTQXc?oc=5">LINK</a>
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+1️⃣ Dakhla : Une délégation malienne explore les opportunités de coopération économique et les potentialités de la région - Medi1 News 🔗<a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtd3ExVzd6cmlyellHYU5kSmVWQV9EVnpGYndZOC04OHVUU08xOW5KSkw1UzhWR2hMRkdDa21FMkZkS01oUGxpeWJtRFB2RU50dGpOWjVja09xcTBG?oc=5">LINK</a>
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ ميناء الداخلة الأطلسي: 76% من الأشغال.. ماذا قد يغيّر اقتصاديًا؟ 🔗<a href="https://www.youtube.com/watch?v=nnglIRRs6uw">LINK</a>
+2️⃣ ميناء جزيرة في المحيط! الداخلة الأطلسي 🔗<a href="https://www.youtube.com/watch?v=Cs_aftOt0R4">LINK</a>
+3️⃣ Sahel : la route vers l&amp;#39;Atlantique est-elle ouverte ? #Shorts 🔗<a href="https://www.youtube.com/watch?v=iULQIN1bGO4">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha publicado que el Puerto de Dakhla Atlántico avanza al 76 % de sus obras y se prevé su puesta en marcha en 2029, según varios medios marroquíes en árabe, francés e inglés. Los titulares destacan que la finalización del proyecto abrirá nuevas oportunidades económicas y facilitará la conexión de Dakhla con mercados internacionales.  
+
+Al mismo tiempo, una delegación de Mali ha visitado el puerto para explorar posibilidades de cooperación económica y el acceso atlántico a través del proyecto de Dakhla, como informan Le360, Medi1 News y Barlaman Today.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-05</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-05)
