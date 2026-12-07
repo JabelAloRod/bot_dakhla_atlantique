@@ -13,6 +13,44 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-07</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-07)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+1️⃣ Morocco provides 11 flights to repatriate 2,800 Senegalese migrants from Dakhla - HESPRESS English - Morocco News 🔗<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNemJoNmFBQmtXQVpnZUh5RVRHT0hUejJVNHBmZ3BONWljU181TnR6dzNWRkhsVVJqRmJCZlBsU25zQlpabmd1ajBBWnlXQlJwYnBqMktYZ2ZwY3RweGtQWFR6Z3JsZEZkTnlYMWJHQTkxSk5tdlVJc3hudVRkdlV4UGtQMTEycmtpdGFvV3FsRWl0Z1o2VFJOanBQbWt0WjNSLUNqaktzZkJKSmdnZnRvX25CSDU?oc=5">LINK</a>
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ Dakhla Atlantique : le Maroc bâtit un port de 35 millions de tonnes face à l&amp;#39;océan 🔗<a href="https://www.youtube.com/watch?v=0caLKR217d8">LINK</a>
+2️⃣ المغرب كيبني جزيرة وسط البحر فالصحرا المغربية أوروبا وإفريقيا كيتسناوها 🔗<a href="https://www.youtube.com/watch?v=K-hkC1aVf6Y">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Marruecos organizó 11 vuelos para repatriar a 2.800 migrantes senegaleses desde Dakhla, según informó HESPRESS.  
+
+En Dakhla Atlántico, el país está construyendo un puerto con capacidad de 35 millones de toneladas frente al océano y, paralelamente, una isla en medio del mar dentro del desierto marroquí, proyecto que según la prensa árabe espera la atención de Europa y África.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-06</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-06)
