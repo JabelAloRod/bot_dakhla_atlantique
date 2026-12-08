@@ -13,6 +13,46 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-08</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-08)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ المغرب يراهن على «بوابة جديدة» نحو أفريقيا من خلال ميناء «الداخلة» الأطلسي - القدس العربي 🔗<a href="https://news.google.com/rss/articles/CBMitwJBVV95cUxPU2ZWeWp0T0VTbWg2OHUtVFVsQ0x6VWo3ZDhSZl82bE41a29LSFBOZG5BbXpSNlVnSGhHWEIxOUNuUjhNLXpIWEVENVBpbU5VbDNMU3dDN1dXSGZHSXpFMFVJWXRqeG13ZlBIMzVjaXp3MWtFaXpCTDZlR196dVRYVEJzeHItcEFjVV8wWktyeTR2ZnBCXzN0VkVfWHlFdTBPRHFRMlF2M3RSWUpQRHFJellFN3BYMTdMb3hFc3dDQm1BY2xfRHcxTGtOYWlBaVBPdjktNTZGTkpCSkp2UzdxNmt5U293ZlJkM2k4eEVJNVVJSjJDcUpxbFlkQ1NTZ3Rlck5lczRMaDFxb2NzLUxTdC1QM2FueXFQdWlyTHZGOVdHTlpfVmN2TUEtWUkxOVkxQjZCcnNpNA?oc=5">LINK</a>
+‎2️⃣ ميناء الداخلة الأطلسي.. مشروع بحري استراتيجي يتقدم نحو مرحلة التشغيل سنة 2029 - البحر انفو 🔗<a href="https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SV1M1RFo2VHU4MTdGTUw3ejQ1MmFqSnE4YWpTeGlsV0FyOTE3bVpVOEFmc0tKRi1xZ2otS2xLYjBWVWRoTFE?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ خبر جديد | ميناء الداخلة الأطلسي: 76 في المية ديال الأشغال والتشغيل فـ2029 🔗<a href="https://www.youtube.com/watch?v=9aGiQpcAI5A">LINK</a>
+2️⃣ أعمق ميناء ف إفريقيا ف الداخلة.. علاش الطريق للساحل باقا مسدودة؟ 🔗<a href="https://www.youtube.com/watch?v=z_IM71g8kag">LINK</a>
+3️⃣ الغول المغربي القادم! ميناء الداخلة الأطلسي (76 % إنجاز) #shorts 🔗<a href="https://www.youtube.com/watch?v=g9NdMK-UDHw">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Los medios de hoy señalan que Marruecos apuesta por el puerto de Dakhla Atlántico como una “nueva puerta” hacia África y lo describen como un proyecto marítimo estratégico que avanza hacia su fase de operación prevista para 2029, con un avance del 76 % de las obras según varios informes.
+
+Asimismo, se destaca que el puerto de Dakhla sería el más profundo de África, aunque se indica que la vía de acceso a la costa sigue estando bloqueada; un vídeo corto también lo promociona como el próximo “gigante marroquí” con un 76 % de ejecución.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-07</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-07)
