@@ -13,6 +13,41 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-09</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-09)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+1️⃣ Morocco, Mauritania Consider Port Cooperation Deal for 2027 - Morocco World News 🔗<a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNam85akhuNWFsYklaWDltcTgzaW5Za3NkblczbDRObFFlcU5LcU1uTmZ6SDlXRzVkNHNPaFlNTHBSOGlWYlZZamF3UHNoSTJDYkM5NzJQOGl2R3l1U0lkamJfTG9QUjRuSHJxYUZDeW5fTXNOcXVISWNzRjVsM1VrbTkteTJMUHBrdzBUTFk3UFcwSS04SW9UTkZWUDNpR25LSFY5eEVxd2lacmc?oc=5">LINK</a>
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+• No hay noticias
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Marruecos y Mauritania están evaluando la posibilidad de celebrar un acuerdo de cooperación portuaria que se implementaría en 2027, según informa Morocco World News. El posible convenio se centraría en la colaboración entre ambos países en el ámbito de los puertos.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-08</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-08)
