@@ -13,6 +13,46 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-10</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-10)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ ميناء الداخلة يدخل الخدمة سنة 2029 - Hespress - هسبريس جريدة إلكترونية مغربية 🔗<a href="https://news.google.com/rss/articles/CBMiowJBVV95cUxNeXktQ1ZSS0Y5cGZjQ01jdHU2QXZ1NElMbWt3TG5LYmJ6YjhNM2JpcWtTRndkMVgwMFEyVGlVai1KNHp5TUNocHlHZmpGOU1DNWVMUzg4S25HbExUYlZvMk1nTzU2Rl82TkVSODZka0JhWXFjelo2QmUxMXVVZi1rSE56SklZTVJ6dnBXSWMxUUowRnNKZWdQdlBWUWIyUElKcl9xNFExWUhjTDlGeWdWN0VIOHdYTmRHWHdxUWZ2NWlDT0hYcUttU2VDem1HeDVRV25LUzA2aWJiczMxdHVMM1BzRnlja0dQdmd5bFZCZ3VQMzRuTl9aV1RDWDJmcHRZOUo0bzhCZVMtMmptT1dRRS1CWXotMzFwMmtfTzJJQXRaWms?oc=5">LINK</a>
+‎2️⃣ مؤسسة ألمانية تقترح ربط ميناء نواذيبو بميناء الداخلة.. تكامل اقتصادي أم تحدٍّ جيوسياسي؟ - aqlame 🔗<a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9jaHF0S0xjMFB5aV93cWx1VVR6ZkZRQ3NNWTVLLVBhcUFGMnpPSFJrc180NUNJcUMtbG5wOWJXQnpzRVk?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ ميناء القنيطرة الأطلسي: 6 ملاير درهم… واش بصح غادي يتبنى؟ 🔗<a href="https://www.youtube.com/watch?v=sZdBtaN7740">LINK</a>
+2️⃣ ميناء الناظور العملاق الجديد ... الغول المغربي الذي تخشى إسبانيا إستيقاظه 🔗<a href="https://www.youtube.com/watch?v=P48nJ1FRbaM">LINK</a>
+3️⃣ علاش المغرب كيبني جزيرة وسط البحر ف الصحرا؟ السر اللي ما كيعرفوش بزاف 🔗<a href="https://www.youtube.com/watch?v=f0PE9rTAtTU">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha publicado que el puerto de Dakhla comenzará a operar en 2029, según informa Hespress. Además, una empresa alemana ha propuesto conectar el puerto de Nouadhibou con el de Dakhla, planteando la cuestión de si se trata de una integración económica o de un desafío geopolítico.
+
+En otros titulares se menciona el proyecto del puerto atlántico de Kenitra, con una inversión de 6 000 millones de dirhams y se cuestiona su puesta en marcha. También se habla del nuevo puerto de Nador, descrito como un “gigante marroquí” que genera preocupación en España, y de la construcción de una isla en medio del mar del Sahara, cuyo propósito no es ampliamente conocido.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-09</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-09)
