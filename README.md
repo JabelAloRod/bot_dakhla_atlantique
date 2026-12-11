@@ -13,6 +13,47 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-11</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-11)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+1️⃣ Dakhla Atlantique : le Maroc au carrefour des échanges entre l’Afrique et l’Amérique latine - Hespress Français - Actualités du Maroc 🔗<a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWmViT2RBTHlXOTlOZEJreWZGbTdVdC11RXk3Q29rNklLTGZmYVc3eGVKcmdqVGZ2YTBaSlpnUVBjN3VmenJTakIwSzlGcFEyQzdCcGpxampKMHIweXlfd01QWWNWSExLaTMxRldia09oVHdGaWplaF9XbnV3bnhpS2F0eU5VV0lZd2Fpa1lUdm83RE9WNDR3OHpSN3ZJbjU3aV9YVWpaU3V5OHpvdVZrR0lfSnpkTGhNWkpWeXlpclM?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ تقرير يستشرف تكامل الداخلة ونواذيبو - Hespress 🔗<a href="https://news.google.com/rss/articles/CBMizAJBVV95cUxNaUMyRk0zVnZJLXNNbXVEdjBEb01IeExrZ3QxTTNLdWZMX05FVjlJTXk0ZnhHOEVCeWRJZ19RWmNDY3dzX3Z0NUFWNzVNa2VpeXl4QzN5QlFZcDVfVTVzZFpoUkRfUmZTa0tjUENSVTh5YXFtUTR2cEg4N0ZhbnNISnczS1V5TG81M3VCVGloVl9wbEVuRWx4VjBEejU2emZPc3BsQ2FQbHFxRDB3bUw3cm5zY0R4R0YzQnY3cFRXLVhhX1ZSUVFVOE1RcDdzSkJ2MExCM3VicE9hbGUtTTg1STY1bF9Ia3p1WHJJMTdFMkZqVnJYNEVLZndObW1xbUFfZHNzUENYWHh6a1YwN2VNeGdmWGVHMDB1VF8yQTV6WkxOTnVMNm9IS28yNVRJclJqazgzQWZMMkpXTmFnRUdScG1LVUdiUk85Vkp3Wg?oc=5">LINK</a>
+‎2️⃣ خبراء دوليون: ميناء الداخلة الأطلسي بوابة المغرب لتعزيز التكامل الاقتصادي بين إفريقيا وأمريكا اللاتينية - https://inews.ma/ 🔗<a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9OVkNVY0RXZmlSMGloNTZKREVwdUp3ZzBzaXRPNDg2emgyckNoemRpeFJWSmpLUThiVzk3MTZrVjlIUjA?oc=5">LINK</a>
+‎3️⃣ الداخلة-وادي الذهب وأوكسيتاني تعززان تعاونهما في البحث والتكوين في الطاقات المتجددة - 2M.ma 🔗<a href="https://news.google.com/rss/articles/CBMiiARBVV95cUxNZ1g0NF9CWHUzSWtQT0FuT0xZVWNzdm5ub3hneHBKeGpiZWtGOEVpYkRDck1ReUYwMFN3SGJfYUxNYTdpWm5CY0NaYzNzcWdQSnNqV0xrb0Rld1BtZXB0dkNSY2RFTXVic2Q2TTlEWDZYeFlhNGtONlF6d2hxajdXM0JZVjZLSm9HVnV5WkZzanR2N0k2RUJka01hZm1mMlA2ZHJFTG5JbWtuc2FyMm5pcW5NeVJJendFNGhNVEpYN2FhdUJPYi1zR2hkRmVZMlFocHdkZXExbjIydml5QlhLRU5nbVR4a1RnTzdQdnhYWkd0QTJYQXpJNVJRd2ZZQzU0Q1RDN3VZdnNVNlB2bG5aNEs4UW4xTHNRal8wMEx4U0JER1pIb3ZZbVcxQ1FpWjFqTGhDbTI2Sk0yWWdhT0VwZmg1NXBaS2czSlFFMlA4QzJESHdQYjhGbUEwQWxZYkdMUjFURXZidkpMMU5YWVRCSTU5a2FkZDlxOEJkVUFhRzYxTld3M3MycU1IT0lVSHNxY2FIdG9DeDhxbGxRYmtOM2ZQWVpwdXlwT2NLYzFsM2x2U3FBZFotcnNnUVB3YkNJUjkxNU5pSlRydk9RQzdhQVZBcWtRby1iYkwwVURoUlVaZkdQa2JWaUlUbldSYzFQcFhrQjVJYUhTWFNBNUJydUZlcG5EbWdf?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ تقرير ألماني يقترح شراكة بين ميناءي الداخلة الأطلسي ونواذيبو #Shorts 🔗<a href="https://www.youtube.com/watch?v=6BldB5Y2n84">LINK</a>
+2️⃣ علاش المغرب كيبني ميناء بـ 1.6 مليار دولار فوسط البحر؟ 🌊 والجزائر تخلات على مشروعها 🔗<a href="https://www.youtube.com/watch?v=-Zo5v3Llkvk">LINK</a>
+3️⃣ ما تراجعش! أعمق ميناء ف إفريقيا كيتبنى ف الداخلة، وجيران الجزائر اختارو المغرب 🔴 🔗<a href="https://www.youtube.com/watch?v=mYxUBALi0iQ">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy varios medios destacan al Puerto de Dakhla Atlantique como un punto clave para los intercambios entre África y América Latina, señalando su integración con el puerto de Nouadhibou y describiéndolo como una puerta para reforzar la integración económica entre ambos continentes. Expertos internacionales y un informe alemán proponen una asociación entre Dakhla Atlantique y Nouadhibou, mientras que se subraya la colaboración en investigación y formación en energías renovables con Wadi al‑Dahab y Oksitani.
+
+Asimismo, se informa que se está construyendo en Dakhla el puerto más profundo de África, con una inversión de 1,6 mil millones de dólares, y que, a diferencia de Argelia, Marruecos continúa con el proyecto. Según los titulares, los vecinos argelinos han optado por el puerto marroquí.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-10</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-10)
