@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-13</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-13)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ حوارات الأطلسي بالرباط.. تأمين الممرات البحرية بين مشاريع قائمة ومقترحات للنقاش - جريدة تنوير.م 🔗<a href="https://news.google.com/rss/articles/CBMiygJBVV95cUxPWENOXzJwZnh5UkRjc29lYUNfckhwSXRFLUp4MWxMaWJOX2MzY2ExOGM3WFYwQXpsTTQyeDNpTHpMWW81djEzeVdhWERJdHFGSTdYWkphVERKNTBseEZQY1lxLUZEYVdReHRBUkgwalRCTG5RREpsOG8zTkFDd2NRUTNBLWozVDdyR09RSGxDRV9vUXA4MlJObDhsbThvS3lCMEFybWd2SGo0cWtyLW9DNkh2bUtCOG1uMWhMVVoySTh4Ni11VnBvVFAxRy1hSG13TVJvLU1DaE9JV1JMMEFsOXM4amJlb0lGRkVKNUF2c1VmVW5LY3ZlU1ZHTVUtRUFYc0ZnOW54bXlFOEVmaVRpSEtOaHA3WlI2WlJ6REZWeHZyX3FuMzY3NWhuM2lRUmExem1HZEd4N3daN1JiNnhxUVZoZmM4RnV3Y0E?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ الداخلة ونواذيبو.. بوابتان لشراكة مغربية موريتانية 🔗<a href="https://www.youtube.com/watch?v=tCWLfBxGCxI">LINK</a>
+2️⃣ المغرب يشيد بوابة إفريقيا نحو الأطلسي.. هل يعيد ميناء الداخلة رسم خريطة التجارة الإقليمية؟ 🔗<a href="https://www.youtube.com/watch?v=YB5RLYZ6wtQ">LINK</a>
+3️⃣ الداخلة في قلب الرهان البحري المغربي باستثمارات تتجاوز جزر الكناري 🔗<a href="https://www.youtube.com/watch?v=PisPV8ZU2QA">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se celebraron en Rabat diálogos sobre el Atlántico centrados en la seguridad de los corredores marítimos, abordando tanto proyectos ya existentes como propuestas que están en discusión, según informó la prensa local. En paralelo, se destacó que los puertos de Dakhla (Marruecos) y Nouadhibou (Mauritania) se presentan como dos puertas de entrada para una asociación entre ambos países.
+
+Asimismo, las publicaciones resaltan que Marruecos promociona a Dakhla como una puerta de África hacia el Atlántico, planteando la posibilidad de que el puerto redefina el mapa del comercio regional. Se menciona también que Dakhla ocupa un lugar central en la estrategia marítima marroquí, con inversiones que superarían las realizadas en las Islas Canarias.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-11</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-11)
