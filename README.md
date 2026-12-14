@@ -13,6 +13,43 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-14</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-14)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ سقط الوسيط، وقام الميناء - Cawalisse 🔗<a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ZzVHa1BXYWlieU1ndHA5OEhHOTlVcjFiVnZRTDRBU3RNNlZHa1AyOEdhdE1jUkJVT1NvUUJsemlWajdLUkptQg?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ المغرب غرق 46 بناية عملاقة فالمحيط... ولكن علاش؟ 😱🇲🇦 🔗<a href="https://www.youtube.com/watch?v=Nc9I_beehXs">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se publicó el titular “سقط الوسيط، وقام الميناء - Cawalisse”.  
+
+Otro titular de la jornada afirma “المغرب غرق 46 بناية عملاقة فالمحيط... ولكن علاش؟ 😱🇲🇦”.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-13</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-13)
