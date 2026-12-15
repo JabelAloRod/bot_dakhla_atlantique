@@ -13,6 +13,41 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-15</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-15)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+1️⃣ Morocco–Latin America: building a new framework for South-South cooperation - Atalayar 🔗<a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN0lZai1pREcxUDNteVpicWxWWmdpYmpnUTRkQXp4UTdxSUp4S3YyRmprREFBQVJYbHR4VWxNelUtbXBWU2RwalIxZUxzM0hZeVA1TzhlVnNZTmRiWG5hN01nZTRGNWxxcXFIVHNVazBnT3p4Mml4eV9WVTYwNW9CTkhJQmFOVHhrVmxRS2ZFT0s0b2NNTkNwUF9WR0VoNmRvYzBjLVhMTlh0Y3ZDSUJYdFRiSjBjRXJRbE9VTGltM19CNTlWUTNlU25aa2J2M09SY2RIVTVIWWo0SENBLXVYcg?oc=5">LINK</a>
+
+📺 <b>YouTube & Vídeos</b>
+
+• No hay noticias
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha publicado en Radio General, a través de Atalayar, una noticia titulada “Morocco–Latin America: building a new framework for South‑South cooperation”. El informe indica que Marruecos y los países de América Latina están trabajando para crear un nuevo marco de cooperación Sur‑Sur.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-14</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-14)
