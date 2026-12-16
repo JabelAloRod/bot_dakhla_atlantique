@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-16</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-16)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ معجزة مغربية في الصحراء! 🇲🇦 أكبر ميناء في إفريقيا بسواعد مغربية 100% 🤯🚢 #shorts 🔗<a href="https://www.youtube.com/watch?v=dxV9OJlXwKQ">LINK</a>
+2️⃣ مرسى الداخلة الأطلسي: مرسى مبنية وسط البحر 🌊🏗️ 🔗<a href="https://www.youtube.com/watch?v=0ws0f71Ljhg">LINK</a>
+3️⃣ 15 مليار درهم: ميناء الداخلة غادي يفتح البحر لإفريقيا #Shorts 🔗<a href="https://www.youtube.com/watch?v=oDjAF8tHWUQ">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Los titulares de hoy presentan el puerto de Dakhla Atlántico como una “maravilla marroquí” y lo describen como el mayor puerto de África, construido íntegramente con mano de obra marroquí.  
+
+Además, indican que el puerto está levantado en medio del mar, con una inversión de 15 mil millones de dirhams, y que su apertura permitirá el acceso al mar para África.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-15</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-15)
