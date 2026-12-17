@@ -13,6 +13,47 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-17</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-17)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+1️⃣ Un taux d’avancement de 76%: le port Dakhla Atlantique comme vous ne l’avez encore jamais vu - Le360 🔗<a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUjdHcUJwMXJMS29FdUZZQnBnYmMzeEYwVzJIeGZzcUxoRFpUMlJHTTRZUm1wck0yWFN1ZUNnOUtiMGxTWlRnTEdoNXBEVlQxNk92TFFicW53UVh4TUVrVTZKVm9BSVZERGcyc0VqUjhHUnMtT1FyY1Z6a3hPRHcyWFlDaDhEb3A4dzhGVUFNNldyRTB6cU11aXQyaDVaV0ZrWmpwVTVZV0dnOGU3Y25yeUJIbDlSY0p1QWpOOVd0T2kyWDVOMUFCOWhIdlJQUlhyRWFPeFdHY0Eta1RHMGc?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ ميناء الداخلة الأطلسي يقترب من الاكتمال بنسبة إنجاز بلغت 76%.. وموعد دخوله الخدمة سنة 2029 - Le 360 Arabe 🔗<a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9McDU3alZGNV80am1PM2NxUklQN21Vd0hxLWthLWY5alNvYm1lbllBdzNvMkFaUm9IeExDU1NlMDk5Sno2bGJlQjQyWHlBWTF0Tl9mRHFpaVd4RHEzZGNEMG52NWpsY0E?oc=5">LINK</a>
+‎2️⃣ ميناء الداخلة يقطع أكثر من ثلاثة أرباع الأشغال.. والتشغيل مرتقب في 2029 - Akhbarona 🔗<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EYm5JSjE3Sjd5QTZudnk0RmYyR0JxY2Exb1hjY2ItVENwRlhLeVVfYzFHUnhLSzh4VXBNVzE5QUZqeWRENjhCbF9xUTU3OXlud1FpaVkzd0w?oc=5">LINK</a>
+‎3️⃣ جمعية ضباط و بحارة الصيد البحري بالداخلة تواكب ورش الميناء الأطلسي بزيارة ميدانية وتثمن جهود إنجازه.. - البحر انفو 🔗<a href="https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuSHJUdTcwVGxuRkdBYVpWVVlyTU9nbjFxOXRwcnR2MmdqbzRVeUpReF95X20ybWVEbjZXMU5sR3phZkVac0E?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ Sahara marocain : découvrez les images impressionnantes du nouveau port de Dakhla 🔗<a href="https://www.youtube.com/watch?v=B22sai2qyHc">LINK</a>
+2️⃣ pourquoi le Maroc construit un port en plein désert à Dakhla ? 🔗<a href="https://www.youtube.com/watch?v=mMR8uyL9C7k">LINK</a>
+3️⃣ جنون و سعار كبير في قناة جزائرية بسبب ميناء الداخلة المغربي 🔗<a href="https://www.youtube.com/watch?v=qSp2_7WQO8U">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+El puerto Dakhla Atlántico avanza con un nivel de ejecución del 76 % y supera los tres cuartos de los trabajos, según varios medios. Se indica que su puesta en marcha está prevista para el año 2029 y que la Asociación de Oficiales y Marineros de Pesca de Dakhla realizó una visita de campo al puerto, valorando positivamente los esfuerzos de su construcción.
+
+En los mismos informes se difunden imágenes del nuevo puerto y se plantean preguntas sobre la razón de construirlo en una zona desértica. Además, un medio argelino expresa una fuerte reacción de enojo y desconcierto frente al proyecto marroquí.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-16</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-16)
