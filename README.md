@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-18</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-18)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ بوابة المغرب البحرية نحو إفريقيا وأمريكا اللاتينية.. ميناء الداخلة الأطلسي يقترب من دخول الخدمة - تليكسبريس - تليكسبريس 🔗<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nWURkSklxdmhjU09BSDBweW1yVE05UmZxTjRrczNXb1h0SnVxVWdiZWVoUEFIelVkNU80N0E4NUFRbWtsRjNYTEg3QdIBU0FVX3lxTFA4OVZOVHRpUjMxWk5pSkRzcWdBZ0ROOFdLTERSSmxVUmlGTGFfZjZWUXVGNW5rRWR1bVpVVkVGUXVUeHNfT0Via0tFbVp3aVpiZ3VJ?oc=5">LINK</a>
+‎2️⃣ الأشغال تتقدم بميناء الداخلة الأطلسي وسط ترقب لدخوله الخدمة في 2029 - جريدة الساحل بريس 🔗<a href="https://news.google.com/rss/articles/CBMiwgJBVV95cUxQYndIZkdEdzRoNFMzZlAzZUMyNzVpaFk5UjVsVE9fMmJQZlFzUTFwcDhqTlNKclNHN2RGMklzN2hDQmhmZlpHQXdCUEJ3M1F1SDBCMU15M2IxdmN0ei05MTNkVWxPa2RmMUVnSmkxYnQ4d1pKZTBmVW9CeEl5bThTd2l0cHZvbE9OTVpIWlFYOFhVOEZ2SVFpR1ZmRUtJTXZwYnRkd3o2RXhXWFBtN1otN2xjWjhra0pScmtzdXNTMVVlLUFwUmhYLTNYNDdYZ0xwVWxReTJGR1JrbjlseTJxOW8wdEY1OUVhU0lQNEVnREVNMVdVMk9aQmRtWXNBNHY5N1hFYVNIRWZZVmJCQndqeE5pR2cwd0pqRmVPV1Q0UlZtaUNhcnBsZ2JMTDZUbUJsQlpYTTBlQlFxSkJYYUI4TWVB?oc=5">LINK</a>
+‎3️⃣ ديابو: نسبة تقدم أشغال ميناء الداخلة المتوسطي - Le 360 Arabe 🔗<a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNdDRLTnRoaFBHemNmS05WWldDMGJGT2UzSnE0ZHdzMmhxSE5zMWtJT2NJV2VsVktnSjdVV1BlZFE3TVRQLThJVWhWWWFzQUU5QTdPQnEtSVF0bE5QVS0zeTRUZm9Xb1E?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ 35 مليون طن فالعام: هادي الطاقة ديال ميناء الداخلة الأطلسي 🚢 #Shorts 🔗<a href="https://www.youtube.com/watch?v=t7_XdtJfA8Q">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Varios medios informan que el puerto de Dakhla Atlántico está próximo a entrar en servicio, presentándose como una puerta marítima de Marruecos hacia África y América Latina, y se espera que su puesta en marcha ocurra en 2029.  
+
+Los trabajos de construcción continúan avanzando, según declaraciones que indican un porcentaje de progreso del proyecto, y el puerto tendría una capacidad prevista de 35 millones de toneladas al año.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-17</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-17)
