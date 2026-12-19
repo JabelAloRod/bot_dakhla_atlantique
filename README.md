@@ -13,6 +13,43 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-19</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-19)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ ميناء الداخلة الأطلسي يسجل نسبة إنجاز تبلغ 75 في المائة لتعزيز الربط الاقتصادي للمغرب بعمقه الإفريقي - Medi1 News 🔗<a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE04NFU2dzdUZlExeXNTM3Jxa0VvbllTeGpzUmhBbk9ER0lWbkMycjROVjc5WFBtVmhRVGo5TnNRczlCOHZMaGVTTFhlY1poTDdpNXlWNWpR?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ De Marrakech à Dakhla, où le Koweït pourrait-il investir au Maroc ? 🔗<a href="https://www.youtube.com/watch?v=WsznhT5KLRk">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+El puerto atlántico de Dakhla ha alcanzado un nivel de avance del 75 % en sus obras, con el objetivo de reforzar la conexión económica de Marruecos con el continente africano, según informa Medi1 News.
+
+En otro ámbito, se plantea la posibilidad de que Kuwait invierta en proyectos marroquíes, abarcando desde Marrakech hasta Dakhla, según una publicación reciente.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-18</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-18)
