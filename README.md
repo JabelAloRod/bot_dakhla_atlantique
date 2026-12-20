@@ -13,6 +13,44 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-20</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-20)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ ولد الرشيد : المغرب منصة استراتيجية لتطوير التعاون الاقتصادي بين أمريكا اللاتينية والكاريبي وإفريقيا - SNRTnews 🔗<a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CeFVNRjM4eVhZYndiVmlMY2RvUmhHNDF1RzZwZUZXU2wzdjA4TVlidTZKbm1UMVdwaDg1Z2o3bzFPY1JwWGxMRDVYRmw0OG8?oc=5">LINK</a>
+‎2️⃣ ولد الرشيد يستثمر التقارب السياسي لتوسيع شراكات المغرب عبر الأطلسي - Hespress 🔗<a href="https://news.google.com/rss/articles/CBMi1gJBVV95cUxQSkNqa3pEYjBHQUxhc2MwbEdrQTd1SDZLaXFCQ09jX3lpdnNtQVJubkUzQTJ6TUVwMWpBUHlJcnlBNzJDVHNvVjZxNHY0bEhIYnB3QjVPLUNzb2dCczl0dGpSNXNVMDFtT09yVURpMmprRDYxZ3R4NFlvT1FHVlI2VnNKbDJBa2tOSUxjNUxybGpKcHhZTzhlR050Q1V0UjNNZ3lXZkZMemgzX2Z2Rlg4R3hQdXV3aWhJelNDVHpJdmxjQ2JuU0ExMERrM1lOMloxbl9jX1JGeVV4b2JudHhxR3hYZmZKdWNaY1YyUm93MTdqYXljSXFuakg4WjNsci10ZDR0aFlnU2FpSlZhYjlVa3FFZHN2Z0tDQU94NU9wQl9ZaGN1OGFiQTNRX2NzN0p0UF8wamwxRnpsQ2wtcGw2djRtSEFVcVo3ZHRFTlcydkZ6SHhCOGc?oc=5">LINK</a>
+‎3️⃣ دبلوماسية برلمانية عابرة للأطلسي.. ولد الرشيد: المغرب يفتح أمام أمريكا اللاتينية سوقا تتجاوز مليار مستهلك - العمق المغربي 🔗<a href="https://news.google.com/rss/articles/CBMiRkFVX3lxTFBCdmwtTWVwTUF0U2Z2RHM1YkFKQXJoalByMUc4c191ellpY2xHVXgySkM5U3VZRk9TT2pjc0pzbkdldG9hM1E?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+1️⃣ Mohamed Ould Errachid : Le Maroc, une plateforme stratégique pour le développement de la coopération économique entre l’Amérique latine, les Caraïbes et l’Afrique - Medi1 News 🔗<a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUdVQ3SV93dnVCaWFJSTFCSGo4aE4wYU50WDhQekRIZU9XY3hPUnFIcS1KdkVYaU1fTnB6UFk2d2N4YjI1NlQtNzhpelAta21HLUtKMzJrVm54RHJX?oc=5">LINK</a>
+2️⃣ Panama : Ould Errachid tient une série d’entretiens en vue de renforcer le partenariat parlementaire du Royaume avec l’Amérique latine et les Caraïbes - Medi1 News 🔗<a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QMDZYZDF1TXBhczh6ODZ0VXBINXVvMlJIWFZwcUpleFVpNlJtcmxCSnZNcjN3dTFNanZpV3JmcFBZbHVDbnVuTFNqRTNockE0czJEdHAwY1ZWRnh6?oc=5">LINK</a>
+
+📺 <b>YouTube & Vídeos</b>
+
+• No hay noticias
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha publicado que Walid Errachid describe a Marruecos como una plataforma estratégica para impulsar la cooperación económica entre América Latina, el Caribe y África, y que el país está aprovechando la cercanía política para ampliar sus alianzas a través del Atlántico, incluyendo la apertura de un mercado que supera los mil millones de consumidores. Asimismo, se menciona que la diplomacia parlamentaria transatlántica está en marcha, con Errachid realizando una serie de entrevistas y encuentros en Panamá con el objetivo de reforzar el vínculo parlamentario del Reino con América Latina y el Caribe.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-19</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-19)
