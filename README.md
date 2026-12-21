@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-21</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-21)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ اجي تفهم علاش ميناء الداخلة الأطلسي: علاش المغرب كيبنيه بحال جزيرة فالبحر؟ 🔗<a href="https://www.youtube.com/watch?v=I4UQR4vie7M">LINK</a>
+2️⃣ مشروع ميناء الداخلة الأطلسي يدخل مرحلة متقدمة بنسبة إنجاز بلغت 76% 🔗<a href="https://www.youtube.com/watch?v=CWaMpIkF_pc">LINK</a>
+3️⃣ علاش المغرب كيبني ميناء الداخلة الأطلسي وسط المحيط؟ 🌊🚢 (أشغال وصلات 76%!) #shorts 🔗<a href="https://www.youtube.com/watch?v=xTCMpcqa__Q">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se publicaron varios titulares que preguntan por la razón de que Marruecos esté construyendo el puerto de Dakhla Atlántico como una especie de isla en medio del mar.
+
+Los mismos medios informan que el proyecto del puerto de Dakhla Atlántico ha entrado en una fase avanzada, alcanzando un nivel de ejecución del 76 %.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-20</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-20)
