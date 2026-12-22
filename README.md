@@ -13,6 +13,42 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-22</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-22)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ علاش المغرب كيبني ميناء عملاق فالداخلة؟ 🇲🇦 🔗<a href="https://www.youtube.com/watch?v=mAH6gmi-9so">LINK</a>
+2️⃣ المينورسو مشات… والرافعات فالداخلة ما وقفاتش #بلادي360 #المغرب 🔗<a href="https://www.youtube.com/watch?v=QX1OHioYkP0">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se publicó un titular que pregunta por la razón de la construcción de un puerto de gran envergadura en Dakhla por parte de Marruecos. En otro titular se indica que, aunque “el menor” se ha ido, las grúas en Dakhla continúan operando, acompañados de los hashtags #بلادي360 y #المغرب.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-21</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-21)
