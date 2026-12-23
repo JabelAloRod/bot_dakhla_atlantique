@@ -13,6 +13,43 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-23</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-23)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ ميناء الداخلة وصل 76%: واش المغرب غادي يربح الرهان؟ 🔗<a href="https://www.youtube.com/watch?v=6PKxQcd2PKo">LINK</a>
+2️⃣ المغرب كيبني جزيرة فالأطلسي بـ15 مليار درهم… شكون غادي يجي ليها؟ 🔗<a href="https://www.youtube.com/watch?v=T8Hz9ZdmJ_o">LINK</a>
+3️⃣ ميناء الداخلة الأطلسي: أرقام المشروع وموعد دخوله الخدمة 🔗<a href="https://www.youtube.com/watch?v=tpT1rIAMkCg">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se han publicado tres titulares sobre el Puerto de Dakhla Atlántico. El primero indica que el proyecto ha alcanzado un avance del 76 % y plantea si Marruecos logrará el objetivo. El segundo menciona que Marruecos está construyendo una isla en el Atlántico con una inversión de 15 mil millones de dirhams, cuestionando quién la visitará. El tercer titular señala que se han divulgado cifras del proyecto y la fecha prevista para que el puerto entre en funcionamiento.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-22</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-22)
