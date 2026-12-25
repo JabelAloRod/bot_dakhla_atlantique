@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-25</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-25)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ من طنجة المتوسط إلى الداخلة الأطلسي.. الرؤية الملكية تعيد رسم موقع المغرب في جغرافية التجارة العالمية - - تليكسبريس 🔗<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0SG9qMnVKd19uVldKOC1nYWFCZXhJSTZBeUdIcnJKbWt6SFpKenZiZTlYd1FpVFEzSzhBV1A3Zk1wbGNlT2YtMmdCRdIBU0FVX3lxTFBocVNLeWlIb0pFdGVWX3IxU3FJQVlIbFVwaDF1bV8yQ0ZXOFFxb2w3MC1kN2o3U0pITVFDTjBXMU00S1p2OEVyM1dCS3BPbVNVVU13?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ 🇲🇦 Dakhla Atlantique : le Maroc bâtit un port géant dans l&amp;#39;océan ! 🚢 🔗<a href="https://www.youtube.com/watch?v=1iXTrY0ew8I">LINK</a>
+2️⃣ أضخم ميناء فـ تاريخ المغرب؟ 🚢 ميناء الداخلة الأطلسي وصل لـ 76%.. بـ 15 مليار درهم 🔗<a href="https://www.youtube.com/watch?v=idEujVFmVfA">LINK</a>
+3️⃣ الداخلة الأطلسي: البور اللي كيحل الأطلسي لإفريقيا 🌊 #Shorts 🔗<a href="https://www.youtube.com/watch?v=HEHr1aNhaOw">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+La visión real está trazando una nueva posición de Marruecos en la geografía del comercio mundial, conectando desde Tánger Mediterráneo hasta Dakhla Atlántico.  
+
+Maroc está construyendo un puerto gigante en el océano Atlántico en Dakhla, descrito como el mayor de la historia del país; la obra avanza al 76 % y cuenta con una inversión de 15 mil millones de dirhams. Un video corto destaca al puerto como la vía que abre el Atlántico para África.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-24</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-24)
