@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-26</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-26)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ Ces 4 pays n&amp;#39;ont pas la mer. Le Maroc veut leur en ouvrir une 🔗<a href="https://www.youtube.com/watch?v=7KUIDZ9_kyk">LINK</a>
+2️⃣ بوابة المغرب نحو إفريقيا: Port Dakhla Atlantique 🔗<a href="https://www.youtube.com/watch?v=aFNr9WPZ7vI">LINK</a>
+3️⃣ Kan de Sahel via Dakhla de Atlantische Oceaan bereiken? | Deel 11 🔗<a href="https://www.youtube.com/watch?v=vjqnM48zerA">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha publicado que Marruecos desea abrir una salida al mar para cuatro países que no tienen litoral.  
+
+Otros titulares presentan el Puerto Dakhla Atlántico como una puerta de Marruecos hacia África y, en una serie titulada “Deel 11”, se plantea la cuestión de si el Sahel puede alcanzar el Océano Atlántico a través de Dakhla.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-25</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-25)
