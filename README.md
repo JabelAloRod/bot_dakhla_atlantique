@@ -13,6 +13,44 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-27</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-27)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ من الميناء الأطلسي إلى المستشفيات.. الداخلة تجسد الرؤية الملكية لتنمية الصحراء المغربية - تليكسبريس - تليكسبريس 🔗<a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmZmJLVkNPNW96YjM2NXJOLTB5ZnZSUW04aXVjbm10cjNyVHJGSVpkTll3Q1FoYWlaRzBuUi1WTXFoanI5VG1VNGhTNNIBU0FVX3lxTE1waHRXa3ZCUHRlTUJGQkJmZUxRVklTeldSeVpGVFc2U2pidmxScTgxNjZIalQzX2ZPR2pjR2dlRXRjY1g2SzItQTR5YzdZUUh4OVRV?oc=5">LINK</a>
+‎2️⃣ الداخلة ترصد أزيد 2 مليار درهم لتطوير الماء والكهرباء والتطهير – اليوم 24 - اليوم 24 🔗<a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPVlZXd044aEN3YWp6ckt2ZVBlWDliLVVqaG5pYjJpSl9SYnF2VTR0ZG1IaTBadk5ZS19reElDQTlIZ1dVWHpIRzF3?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ ميناء الداخلة بـ15 مليار: علاش جزر الكناري خايفة؟ 🔗<a href="https://www.youtube.com/watch?v=PpZbM6QncFQ">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Los titulares de hoy indican que el puerto de Dakhla se presenta como parte de la visión real para el desarrollo del Sahara marroquí, extendiéndose desde la infraestructura portuaria hasta la construcción de hospitales.  
+
+Además, se informa que Dakhla ha asignado 2 000 millones de dirhams para mejorar el suministro de agua, electricidad y sistemas de saneamiento, y que el proyecto del puerto, valorado en 15 mil millones, ha generado inquietud en las Islas Canarias.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-26</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-26)
