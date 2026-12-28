@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-28</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-28)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ علاش المغرب غادي يبني ميناء بـ12.6 مليار درهم وسط البحر؟ 🇲🇦 🔗<a href="https://www.youtube.com/watch?v=C0KIXmtTkJU">LINK</a>
+2️⃣ Dakhla Atlantique : un port géant pour changer l&amp;#39;avenir du Sud ? 🔗<a href="https://www.youtube.com/watch?v=ZD_J4efEi1s">LINK</a>
+3️⃣ Three Ports, One VisionMorocco&amp;#39;s Maritime Transformation 🔗<a href="https://www.youtube.com/watch?v=vGwxiRWm-4M">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se han publicado varios titulares que abordan la iniciativa de Marruecos de construir un puerto en medio del mar, con un presupuesto de 12,6 mil millones de dirhams.  
+
+Otros encabezados destacan que el proyecto Dakhla Atlantique contempla un puerto de gran envergadura que podría influir en el futuro del sur del país, y que forma parte de una visión que agrupa tres puertos dentro de la transformación marítima de Marruecos.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-27</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-27)
