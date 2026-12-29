@@ -13,6 +13,47 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-29</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-29)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+1️⃣ BILAN 2026 : le Maroc a tenté de rendre irréversible l’occupation du Sahara occidental (2) - No te olvides del Sahara Occidental 🔗<a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPYUJ0b2syQ1kwdlgtam9Tc3JkRG5VdE1wNTRkX1F6cUlTTDkzOC1GbmRNT2UzN0NfZTBpMm9EU1gzRFJHSGV0WF9hdDQ4dC1aNVJDaUVWdkRFeVdNeGtKejJHTXNNV1FkTHFtRHlyRWswSUMzeDNhOTUyR0tSaDR6d3Baem0tYlhIbkw0TW1lT2x2aHJpazE4aWxrTjU2N3lJTzU0WElB?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ ميناء الداخلة يدفع جزر الكناري إلى التفكير في خفض الرسوم ا?... - كِشـ24 🔗<a href="https://news.google.com/rss/articles/CBMiigRBVV95cUxNNE9YNVNqaDRYYlkxa053MGJWTEN0QnJSYWZhaFktei0teGVhNFloRElxUnJlY3kwVkRQaXlGcjVLd0dseXFFUzBLOTItSTl6aXVWeUp0YXFnVXNNOHc0c29DQ3prXzMzNTNRUlQ2Q3F3Q2hpNVIzcXdnVWZ4d1NiOHpqWnA5cHVKaWdCVkhmbUJKbDVkMUJOeUNKaDVFSHM5VVhEa01rVkt1UE85dWhNWk15SS1VaGMweUdfWVhSWUNCdEo3c1BuVE03YUpnbEptSWwxTTUxR2JmY1VuRFF4bnJmT3h3aHhvY1loRU9Ba2pCcHliUDNnX3JaenVsSFNyenRFbk1MZmtsa1pBWGlHTEZXaGE5UW9wd1hYQVowcnl3S0hDRDFRRGtibGI3emZYN0tRV2pSaUZlRFFYajdXVVU2UGJTamt4azJyX2dXWFNNWDU3Q25YZGdCVG16UDVuMkJLN0ZTTW14QmFBaERCOENHVGJ1X3RmSm1seXRIcklhN0RRRkIzbGY4aFVPUzhxWlBxSEcwOUMwTnI4T2dUSmVvSXpHVFNKcHF5ZlZrUXN2NlNWSm9KbG9BWnVhMHVqTGdsWjl2SVdjSHpTR3NDYjZkQ0tBU0tNZ2RRcUF3VThibDh3RWZ3OWZhbDhnUGRabWkyalJPRmdjZzdmcTJLNFF2WEY5emhjOEHSAY8EQVVfeXFMTldQRFp3c2Jzd2xDd0ZLMGVISGl4NnpsaUpFeGZXS2p6NXI0VnllQnpOMUx5Nk82ZTF3T0J1bG9vRjZheklzS05jRmltcjBOLThwU3RRdURyMmtXWGJQMGxuYWRtWWVQMEplTmNpUWRTN2E3U3I1ejZEOEJZQmhsZU5zUGltRXgtaG9qdTUxZDZaOUJCMlJ5d2hfMDVoSHM2S1FNbVVGLTZ5aGhZVFEteVFnbUkwRUZ4LUZ5aUVKbnJVbWxVSUNTbzNXQnlGUFVYS3BmR0Fmd3BzS09VZzFuWm42VV9JeWp3TEVJUHhVcGxtVzRNOGlFeGJId3RLWFlDaTBiRk5qc3ZBLTFlZUI0ZXhIckpkZHp0am8teE5rRURBbmNaV2JVVkpvbDF1ZmpFRDNzMl93XzhveWo5cnhjNVZ6c0N1ZnhWcElwUngwVDhsQ1ltblZnVUd1TTNJYnFqSDlsYnE2WEVGV0RlZFlGTjVtNFhwYkNualpNRlBlVFYxN1hqSXpWekJxbUkwUWtpNnlXa2hTZjUzaDFmbWJFS3g0a0hiTmJKeDhHY24ya1lsT0lqMXBKbk5LVGhOcWhLbXpfSVF1MFE2M3owbEpXOTd3WmloQVk5cERBc3JNVkZkOURSSnZwSlZzb0s3a252M3Q0TTdqbnozS3RSRzVldlhLZkxyTC1SMzdHTVozdTA?oc=5">LINK</a>
+‎2️⃣ ميناء الداخلة يدفع جزر الكناري إلى التفكير في خفض الرسوم المينائية - https://inews.ma/ 🔗<a href="https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5palBFTHRaWWhpZFIwdzVrQWNGOUFIQ3BVWGdzeDNWZTctcG94Yk13U0RfNUZwdVM1VHFLaDVGRUxDZHc?oc=5">LINK</a>
+‎3️⃣ من طنجة المتوسط إلى الداخلة الأطلسي.. المغرب يعزز موقعه في خارطة التجارة البحرية العالمية - الشمال بريس 🔗<a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLcTliOGdXXzI0WlZLbERlMkx6N3EzdEhfTDg2NkMxOHpiSUZkVW91Z19LV2loTUVOTmljY2pYazlmSXZ3b0ZvUXItNDgwRDQ?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ 41 مليون طن: ميناء الداخلة الأطلسي وصل 76% 🔗<a href="https://www.youtube.com/watch?v=ySO74KBCpW0">LINK</a>
+2️⃣ المغرب كيبني ميناء فالداخلة بـ 15 مليار درهم… شنو غادي يربح منّو؟ 🔗<a href="https://www.youtube.com/watch?v=DwpneUjGRmw">LINK</a>
+3️⃣ ميناء الداخلة الأطلسي وصل 76%.. مشروع بـ15 مليار درهم كيغيّر حسابات المغرب؟ 🔗<a href="https://www.youtube.com/watch?v=S9A6qjg4-M4">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha destacado la expansión del Puerto de Dakhla Atlántico, con una inversión de 15 mil millones de dirhams y una utilización del 76 % de su capacidad de 41 millones de toneladas. La ampliación del puerto, que se enmarca en la estrategia de conectar Tangier‑Med con Dakhla, busca reforzar la posición de Marruecos en la cartografía del comercio marítimo mundial.
+
+Los movimientos en Dakhla también han llamado la atención de las Islas Canarias, que están considerando reducir sus tarifas portuarias. Paralelamente, se señala que Marruecos ha intentado hacer irreversible la ocupación del Sáhara Occidental.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-28</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-28)
