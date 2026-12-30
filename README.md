@@ -13,6 +13,44 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-30</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-30)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+1️⃣ Dakhla Atlantique se erige como bisagra con Tánger y pone en jaque a Las Palmas - Canarias en Pleno 🔗<a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWjBGaklibkFPbE9JQmt6QndUQ2k0RVFKcVV3Z1FBaFFVeHZGOU1BSG5yTHVhRWQzcHhUQV9naGdLSmpGdGE0RTE2TE1QTkpZMThrMUJxTFZwNVJpNlFOYkp2ZDFfOXNuVEhCU2ZJejRiNVRnR25MUUdDTTA?oc=5">LINK</a>
+
+🇫🇷 <b>Francés</b>
+1️⃣ Infrastructures Maroc : les projets du leadership regional - EcoActu 🔗<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQMEZSbXh2U3JtN2lzMExZb0hlVmtLTEo1MmF1M1h1MjRkTDQxYlpfSU1rNlgwckpueWdtTEtOQ25uX2F0bjYxNDVkYTBWaHNQbklTVkNKSUZuWlNGdXIzUXd5VldxZ2djTTE2NkhzaG9qTjBTdGp6RXllMWUyVEdIc1R2R2VVRVNYMXA2Uw?oc=5">LINK</a>
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ ميناء الداخلة المغربي يرعب الإسبان في جزر الكناري المحتلة 🔗<a href="https://www.youtube.com/watch?v=nsWPGVyV0xM">LINK</a>
+2️⃣ لماذا يبني المغرب ميناءً في قلب المحيط؟ 🔗<a href="https://www.youtube.com/watch?v=4shNzizFewI">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha destacado que el Puerto de Dakhla Atlantique se presenta como una bisagra entre Tánger y Las Palmas, lo que, según la publicación de Canarias en Pleno, pone en jaque a la ciudad canaria. Otros medios señalan que el proyecto forma parte de los planes de infraestructura de Marruecos que buscan consolidar su liderazgo regional.
+
+En la misma jornada, fuentes en árabe indican que el puerto de Dakhla genera preocupación entre los españoles de las Islas Canarias, describiéndolo como una amenaza, mientras que otra publicación se pregunta por los motivos que lleva a Marruecos a construir un puerto en el corazón del océano.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-29</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-29)
