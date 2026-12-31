@@ -13,6 +13,45 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Diciembre</b></summary>
 
 <details>
+<summary>📅 <b>2026-12-31</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-31)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+1️⃣ Fishery Landings Down 22% in Dakhla, Up 32% Nationwide at End of Nov. - HESPRESS English - Morocco News 🔗<a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0podFZDaUR5RXQ3WDdabjg3TTA5bm9NX19VWlhJM3JMSjRRdTgwRzZOdDRrRndPVVBHSkV4S2cxa1QwWG5nc1lvTmtEc0lXcTczR2NTVHo4WmJ1NF9ZYkUxbWtPd2g3S2tCU3NUb2Z6YklVWmJJZVlNRkw5NjlDVG9XT2R6Qlotb0JNRWtqcEVCNEZ3cC1KVkRIVGhhTnV0aW1n?oc=5">LINK</a>
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ أربعة بلدان لا بحر لها، والمغرب يريد أن يفتح لها بابًا على المحيط 🔗<a href="https://www.youtube.com/watch?v=l28SX08f1H0">LINK</a>
+2️⃣ دول الساحل تسد عليها البحر و شافت فالداخلة طريق 🔗<a href="https://www.youtube.com/watch?v=fljA81agM3g">LINK</a>
+3️⃣ مشروع ميناء الداخلة الأطلسي #المغرب #أخبار_المغرب #الداخلة #shorts 🔗<a href="https://www.youtube.com/watch?v=Q61iD4OHrI8">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Los informes de hoy indican que las capturas pesqueras en Dakhla disminuyeron un 22 % al cierre de noviembre, mientras que a nivel nacional aumentaron un 32 % en el mismo período, según Hespres English. Además, se menciona que Marruecos desea ofrecer una salida al mar a cuatro países que no tienen litoral.
+
+En otros titulares se señala que algunos países costeros están limitando el acceso al mar y consideran a Dakhla como una vía alternativa, y se hace referencia al proyecto del puerto atlántico de Dakhla.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2026-12-30</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2026-12-30)
