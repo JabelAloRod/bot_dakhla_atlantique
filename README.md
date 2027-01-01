@@ -7,6 +7,57 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 ---
 
 <details>
+<summary>📁 <b>2027</b></summary>
+
+<details>
+<summary>📂 <b>Enero</b></summary>
+
+<details>
+<summary>📅 <b>2027-01-01</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2027-01-01)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+‎1️⃣ ميناء الداخلة الأطلسي يربك حسابات جزر الكناري ويدفعها لدراسة تخفيض الرسوم لاستقطاب السفن - الصحيفة 🔗<a href="https://news.google.com/rss/articles/CBMixgJBVV95cUxNZHhsazR6N3RtbUNVY21lMzBWOWp0dnNNV0wzX0pKcHZVbHdIVTJrRWpYeXlwRWhDRXphQ3hVV2NQR0ROZ2ZtaHo2SWgyVWZIQzFpVWRmQTJpWGhvR3BabmtmMm5rS1F2eU1hQ3gtSFdnVklja0NZNnN6OFktUGNaZTdZOF9kVlF4LW52cFVCeUVEZGNSVDlpU05tSU5OSFBvdUQzUTVqcWlOdkhGNElac29iMmRtR2dIOEhrVFMwdHZfelcxcmVuTkhBdFk4UXRnVC1fYWtiVlhfbl8wRTBXZU1VTmpwQkYwRDg4ZjhudHlXdzZaaUtTbHR0Z013cFdkckVYcmxMZzVnSENQczY2eS04MTdLVUtGR0h5dlZ1cjNvUW1qdmpNTFVJajBLRFgwZDJJZVZfTlhlWGNyMEJjdTJqVGxqZw?oc=5">LINK</a>
+‎2️⃣ ميناء الداخلة يقلق جزر الكناري.. إسبانيا تدرس هذه الخطوة لمواجهة المنافسة المغربية - NadorCity.Com 🔗<a href="https://news.google.com/rss/articles/CBMihARBVV95cUxQbjd6ZHdRY2lVdURoVmNkZXFaVFI5dFN3NXMwczNMMnFoazZfWTYwcm5jNjVJWm1tZjdPdXNEZjZIaEMyOHNBVWlINjBUaDFIMWFDbm4zNXhONUxYZjVCSWtlX01pOUpXMUlsQnJkMWlvU0dpbGpDZjh6dVdaSklQSTJaaEowckNNOVZQTGdIbEdfWXlQYl9RQUFNRDZqY2htcklCdmgtQWotUERKaTBkYXZHWFJLcEprOTZEb3JFanZ2SlI5OUZMMFpQQk4yNVdFZUkwQWU2RDN2WjIwMnRnQjRNYlE0LXhNQ215VW9YcE13SXJhZE5zUlY0cGo0TmVKaUtmQU8tZFgxRmpoSWd3bl84ZkZDYVkxQVBNVm1LTG9veFJIRFFtYjktclRidkV1UWRVemtfNXFldDZYVUZwS3p2U3lzdGdjc0I5ZG1IMGlIblVYOFk0bV9Xbmp5ZFU0aE55Vkx6ZEczWEQtUTUtVjBsdFF4TTdrTHpRNkRkYk4tY1lIdVhhbURRLVI0a1NJSW9EVGNKWU9hS0t2YzNwdzdUMFlKQ3pkTjNqVnNlenozM1hOYzNGS04zY2hsLVZRZm1JWUlpa2RSZGpzUjdFcU9KRHlOejctVXJkRzVHeEpzSmNuSXNFTUpFNGd1Y1hlMGEyTTlqVFFmUmZFdDdHVmV4Vjg?oc=5">LINK</a>
+‎3️⃣ هل يغير ميناء الداخلة موازين القوة بين الموانئ الأطلسية؟ - الأيام 24 🔗<a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tWGRseXFPSkhZTjRSbE5RZFVXaFJRQ0RHWFROa3ZqcHBSMG1ta0xISkQybHhJcXJzZWp6RlJIdTVid3pBSURYMkVuNTljdUp6SWJnQXVzYTk?oc=5">LINK</a>
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+1️⃣ Ports marocains : 2026, une année charnière pour l'ambition maritime du Royaume - Medi1 News 🔗<a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBZWlMRlc3WWtIajg0bE9ZMHM4Rk5VVTlNT09mUUtVajdfTmRHbmh0RWRGcUEtUUhWUUdYdVlZM2RZZkxiME9ubFhIaExvRDR5VGFpVHRtSTQtVWR4?oc=5">LINK</a>
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ ثورة المغرب 2027.. 5 مشاريع عملاقة غادي تغيّر وجه المغرب للأبد! 🇲🇦 🔗<a href="https://www.youtube.com/watch?v=Dva_NIlpQG8">LINK</a>
+2️⃣ Ports marocains : 2026, une année charnière pour l´ambition maritime du Royaume 🔗<a href="https://www.youtube.com/watch?v=1UTv0UUvFH4">LINK</a>
+3️⃣ ميناء الداخلة 15 مليار وسط البحر 🌊 🔗<a href="https://www.youtube.com/watch?v=as5Kf8jTUzI">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy los medios destacan que el puerto de Dakhla Atlántico está generando preocupación en las Islas Canarias, lo que ha llevado a España a estudiar la posibilidad de reducir las tarifas para atraer buques y enfrentar la competencia marroquí. Asimismo, se plantea la cuestión de si dicho puerto podría modificar el equilibrio entre los puertos atlánticos.
+
+En otras notas se señala que 2026 se presenta como un año clave para la ambición marítima del Reino, según publicaciones y la radio Medi1, y que se anuncian cinco proyectos de gran envergadura previstos para 2027 que, según los titulares, transformarían el país. Además, un titular menciona una cifra de 15 mil millones vinculada al puerto de Dakhla.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+</details>
+
+</details>
+
+<details>
 <summary>📁 <b>2026</b></summary>
 
 <details>
