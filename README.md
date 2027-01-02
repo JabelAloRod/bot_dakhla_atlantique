@@ -13,6 +13,43 @@ Los datos estructurados (los que usa el bot de Telegram para `/registro-historic
 <summary>📂 <b>Enero</b></summary>
 
 <details>
+<summary>📅 <b>2027-01-02</b> — pulsa para ver el reporte completo</summary>
+
+🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2027-01-02)
+
+📰 <b>Prensa Escrita Internacional</b>
+
+🇪🇸 <b>Español</b>
+• No hay noticias
+
+🇫🇷 <b>Francés</b>
+• No hay noticias
+
+🇲🇦 <b>Árabe</b>
+• No hay noticias
+
+🇬🇧 <b>Inglés</b>
+• No hay noticias
+
+🎙️📻 <b>Podcasts & Radio</b>
+
+• No hay noticias
+
+📺 <b>YouTube & Vídeos</b>
+
+1️⃣ المغرب كيبني ميناء وسط المحيط بـ15 مليار درهم! 🇲🇦 🔗<a href="https://www.youtube.com/watch?v=2oSnTz1M-cY">LINK</a>
+2️⃣ ميناء الداخلة: 15 مليار درهم… وما قايسش الأرض! علاش بناوه وسط البحر؟ 🇲🇦 🔗<a href="https://www.youtube.com/watch?v=FH5TMcK93Bg">LINK</a>
+3️⃣ ميناء الداخلة الأطلسي: 75 في المئة إنجاز والتشغيل سنة 2029 🔗<a href="https://www.youtube.com/watch?v=phZGMxiirvE">LINK</a>
+
+🤖✨ <b>Resumen Diario de la IA</b> ✨🤖
+
+Hoy se ha publicado que Marruecos está construyendo el puerto de Dakhla Atlántico en medio del océano con una inversión de 15 mil millones de dirhams, generando preguntas sobre la ubicación del proyecto. Los titulares también indican que el puerto ya ha alcanzado un 75 % de avance y que su puesta en marcha está prevista para el año 2029.
+
+🤖 Informe generado por Mamé el Bot 🤖
+
+</details>
+
+<details>
 <summary>📅 <b>2027-01-01</b> — pulsa para ver el reporte completo</summary>
 
 🚢 <b>REPORTE DIARIO: PUERTO DE DAKHLA ATLANTIQUE</b> (2027-01-01)
